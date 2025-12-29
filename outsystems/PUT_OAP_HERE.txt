@@ -1,0 +1,1 @@
+After you export your OutSystems app, place the .oap file in this folder and rename it to OutSystemsMiniLab.oap
